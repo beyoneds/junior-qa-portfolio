@@ -1,0 +1,131 @@
+{
+  "date": "2026-12-03",
+  "timezone": "Asia/Tbilisi",
+  "newmanVersion": "6.2.3",
+  "target": "https://postman-echo.com",
+  "requests": 8,
+  "assertions": 16,
+  "failures": 0,
+  "results": [
+    {
+      "id": "API-01",
+      "method": "GET",
+      "statusCode": 200,
+      "assertions": [
+        {
+          "name": "HTTP 200",
+          "status": "PASS"
+        },
+        {
+          "name": "orderId is echoed",
+          "status": "PASS"
+        },
+        {
+          "name": "limit remains a string",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "id": "API-02",
+      "method": "GET",
+      "statusCode": 200,
+      "assertions": [
+        {
+          "name": "HTTP 200",
+          "status": "PASS"
+        },
+        {
+          "name": "Unicode and reserved characters survive encoding",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "id": "API-03",
+      "method": "GET",
+      "statusCode": 200,
+      "assertions": [
+        {
+          "name": "HTTP 200",
+          "status": "PASS"
+        },
+        {
+          "name": "Custom request header is echoed",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "id": "API-04",
+      "method": "POST",
+      "statusCode": 200,
+      "assertions": [
+        {
+          "name": "HTTP 200",
+          "status": "PASS"
+        },
+        {
+          "name": "JSON values and types are preserved",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "id": "API-05",
+      "method": "PUT",
+      "statusCode": 200,
+      "assertions": [
+        {
+          "name": "HTTP 200",
+          "status": "PASS"
+        },
+        {
+          "name": "Replacement body is echoed",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "id": "API-06",
+      "method": "PATCH",
+      "statusCode": 200,
+      "assertions": [
+        {
+          "name": "HTTP 200",
+          "status": "PASS"
+        },
+        {
+          "name": "PATCH body contains only the requested field",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "id": "API-07",
+      "method": "DELETE",
+      "statusCode": 200,
+      "assertions": [
+        {
+          "name": "HTTP 200",
+          "status": "PASS"
+        },
+        {
+          "name": "Target identifier is echoed",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "id": "API-08",
+      "method": "GET",
+      "statusCode": 404,
+      "assertions": [
+        {
+          "name": "HTTP 404",
+          "status": "PASS"
+        }
+      ]
+    }
+  ]
+}

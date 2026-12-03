@@ -1,0 +1,327 @@
+{
+  "info": {
+    "name": "Junior QA Portfolio | Postman Echo",
+    "description": "Проверки HTTP, сериализации JSON и передачи параметров. Postman Echo возвращает полученные данные и не хранит заказы.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "https://postman-echo.com",
+      "type": "string"
+    }
+  ],
+  "item": [
+    {
+      "name": "API-01 | GET query",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/get?orderId=QA-104&limit=2",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "get"
+          ],
+          "query": [
+            {
+              "key": "orderId",
+              "value": "QA-104"
+            },
+            {
+              "key": "limit",
+              "value": "2"
+            }
+          ]
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 200\", function () {",
+              "  pm.response.to.have.status(200);",
+              "});",
+              "pm.test(\"orderId is echoed\", function () {",
+              "  pm.expect(pm.response.json().args.orderId).to.eql(\"QA-104\");",
+              "});",
+              "pm.test(\"limit remains a string\", function () {",
+              "  pm.expect(pm.response.json().args.limit).to.eql(\"2\");",
+              "});"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "API-02 | GET encoded characters",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/get?q=%D1%80%D1%8E%D0%BA%D0%B7%D0%B0%D0%BA%20%26%20%D1%81%D1%83%D0%BC%D0%BA%D0%B0",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "get"
+          ],
+          "query": [
+            {
+              "key": "q",
+              "value": "рюкзак & сумка"
+            }
+          ]
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 200\", function () {",
+              "  pm.response.to.have.status(200);",
+              "});",
+              "pm.test(\"Unicode and reserved characters survive encoding\", function () {",
+              "  pm.expect(pm.response.json().args.q).to.eql(\"рюкзак & сумка\");",
+              "});"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "API-03 | GET custom header",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "X-QA-Run",
+            "value": "portfolio"
+          }
+        ],
+        "url": {
+          "raw": "{{baseUrl}}/headers",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "headers"
+          ]
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 200\", function () {",
+              "  pm.response.to.have.status(200);",
+              "});",
+              "pm.test(\"Custom request header is echoed\", function () {",
+              "  pm.expect(pm.response.json().headers['x-qa-run']).to.eql(\"portfolio\");",
+              "});"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "API-04 | POST nested JSON",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/post",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "post"
+          ]
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"orderId\": \"QA-104\",\n  \"items\": [\n    {\n      \"sku\": \"BACKPACK\",\n      \"qty\": 2\n    }\n  ],\n  \"gift\": false\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 200\", function () {",
+              "  pm.response.to.have.status(200);",
+              "});",
+              "pm.test(\"JSON values and types are preserved\", function () {",
+              "  pm.expect(pm.response.json().json).to.eql({\"orderId\":\"QA-104\",\"items\":[{\"sku\":\"BACKPACK\",\"qty\":2}],\"gift\":false});",
+              "});"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "API-05 | PUT complete JSON",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/put",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "put"
+          ]
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"orderId\": \"QA-104\",\n  \"status\": \"paid\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 200\", function () {",
+              "  pm.response.to.have.status(200);",
+              "});",
+              "pm.test(\"Replacement body is echoed\", function () {",
+              "  pm.expect(pm.response.json().json).to.eql({\"orderId\":\"QA-104\",\"status\":\"paid\"});",
+              "});"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "API-06 | PATCH partial JSON",
+      "request": {
+        "method": "PATCH",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/patch",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "patch"
+          ]
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"status\": \"cancelled\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 200\", function () {",
+              "  pm.response.to.have.status(200);",
+              "});",
+              "pm.test(\"PATCH body contains only the requested field\", function () {",
+              "  pm.expect(pm.response.json().json).to.eql({\"status\":\"cancelled\"});",
+              "});"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "API-07 | DELETE query",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/delete?orderId=QA-104",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "delete"
+          ],
+          "query": [
+            {
+              "key": "orderId",
+              "value": "QA-104"
+            }
+          ]
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 200\", function () {",
+              "  pm.response.to.have.status(200);",
+              "});",
+              "pm.test(\"Target identifier is echoed\", function () {",
+              "  pm.expect(pm.response.json().args.orderId).to.eql(\"QA-104\");",
+              "});"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "API-08 | GET HTTP 404",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/status/404",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "status",
+            "404"
+          ]
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 404\", function () {",
+              "  pm.response.to.have.status(404);",
+              "});"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

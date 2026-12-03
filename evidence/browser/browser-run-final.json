@@ -1,0 +1,1115 @@
+{
+  "date": "2026-12-03",
+  "timezone": "Asia/Tbilisi",
+  "browser": "Microsoft Edge 158.0.4370.45",
+  "viewport": "1280 × 900",
+  "os": "Windows 11 25H2 (26200.9974)",
+  "builds": {
+    "old": "0b136257b63e9f47424ca0aa8d2b4c0451390c79",
+    "current": "558efe07ca87644afd28eb6978f309fff090c638",
+    "game": "478b6ec346e3787f589e4af751378d06ded4cbbc"
+  },
+  "current": [
+    {
+      "id": "WEB-01",
+      "status": "PASS",
+      "actual": [
+        "/inventory.html",
+        6
+      ],
+      "expected": [
+        "/inventory.html",
+        6
+      ]
+    },
+    {
+      "id": "WEB-02",
+      "status": "PASS",
+      "actual": [
+        "/",
+        "Epic sadface: Username and password do not match any user in this service"
+      ],
+      "expected": [
+        "/",
+        "Epic sadface: Username and password do not match any user in this service"
+      ]
+    },
+    {
+      "id": "WEB-03",
+      "status": "PASS",
+      "actual": [
+        "/",
+        "Epic sadface: Username is required"
+      ],
+      "expected": [
+        "/",
+        "Epic sadface: Username is required"
+      ]
+    },
+    {
+      "id": "WEB-04",
+      "status": "PASS",
+      "actual": [
+        "/",
+        "Epic sadface: Sorry, this user has been locked out."
+      ],
+      "expected": [
+        "/",
+        "Epic sadface: Sorry, this user has been locked out."
+      ]
+    },
+    {
+      "id": "WEB-05",
+      "status": "PASS",
+      "actual": [
+        7.99,
+        9.99,
+        15.99,
+        15.99,
+        29.99,
+        49.99
+      ],
+      "expected": [
+        7.99,
+        9.99,
+        15.99,
+        15.99,
+        29.99,
+        49.99
+      ]
+    },
+    {
+      "id": "WEB-06",
+      "status": "PASS",
+      "actual": [
+        "Sauce Labs Backpack",
+        "$29.99"
+      ],
+      "expected": [
+        "Sauce Labs Backpack",
+        "$29.99"
+      ]
+    },
+    {
+      "id": "WEB-07",
+      "status": "PASS",
+      "actual": [
+        [
+          "Sauce Labs Backpack"
+        ],
+        [
+          "1"
+        ]
+      ],
+      "expected": [
+        [
+          "Sauce Labs Backpack"
+        ],
+        [
+          "1"
+        ]
+      ]
+    },
+    {
+      "id": "WEB-08",
+      "status": "PASS",
+      "actual": [
+        0,
+        []
+      ],
+      "expected": [
+        0,
+        []
+      ]
+    },
+    {
+      "id": "WEB-09",
+      "status": "PASS",
+      "actual": [
+        "/checkout-step-one.html",
+        "Error: Postal Code is required"
+      ],
+      "expected": [
+        "/checkout-step-one.html",
+        "Error: Postal Code is required"
+      ]
+    },
+    {
+      "id": "WEB-10",
+      "status": "PASS",
+      "actual": [
+        [
+          "Item total: $29.99",
+          "Tax: $2.40",
+          "Total: $32.39"
+        ],
+        "/checkout-complete.html",
+        []
+      ],
+      "expected": [
+        [
+          "Item total: $29.99",
+          "Tax: $2.40",
+          "Total: $32.39"
+        ],
+        "/checkout-complete.html",
+        []
+      ]
+    },
+    {
+      "id": "WEB-11",
+      "status": "FAIL",
+      "actual": {
+        "images": [
+          "/assets/sl-404-Cq1a9k9X.jpg",
+          "/assets/sl-404-Cq1a9k9X.jpg",
+          "/assets/sl-404-Cq1a9k9X.jpg",
+          "/assets/sl-404-Cq1a9k9X.jpg",
+          "/assets/sl-404-Cq1a9k9X.jpg",
+          "/assets/sl-404-Cq1a9k9X.jpg"
+        ]
+      },
+      "expected": "Six distinct product images",
+      "screenshot": "WEB-11.png"
+    },
+    {
+      "id": "WEB-12",
+      "status": "FAIL",
+      "actual": "Sauce Labs Fleece Jacket",
+      "expected": "Sauce Labs Backpack",
+      "screenshot": "WEB-12.png"
+    },
+    {
+      "id": "WEB-13",
+      "status": "FAIL",
+      "actual": [
+        29.99,
+        9.99,
+        15.99,
+        49.99,
+        7.99,
+        15.99
+      ],
+      "expected": [
+        7.99,
+        9.99,
+        15.99,
+        15.99,
+        29.99,
+        49.99
+      ],
+      "screenshot": "WEB-13.png"
+    },
+    {
+      "id": "WEB-14",
+      "status": "FAIL",
+      "actual": [
+        "Add to cart",
+        []
+      ],
+      "expected": [
+        "Remove",
+        [
+          "1"
+        ]
+      ],
+      "screenshot": "WEB-14.png"
+    },
+    {
+      "id": "WEB-15",
+      "status": "FAIL",
+      "actual": [
+        "Remove",
+        [
+          "1"
+        ]
+      ],
+      "expected": [
+        "Add to cart",
+        []
+      ],
+      "screenshot": "WEB-15.png"
+    },
+    {
+      "id": "WEB-16",
+      "status": "FAIL",
+      "actual": {
+        "fields": [
+          "Tester",
+          ""
+        ],
+        "route": "/checkout-step-one.html",
+        "errors": [
+          "Error: Last Name is required"
+        ]
+      },
+      "expected": {
+        "fields": [
+          "Alex",
+          "Tester"
+        ],
+        "route": "/checkout-step-two.html",
+        "errors": []
+      },
+      "screenshot": "WEB-16.png"
+    },
+    {
+      "id": "WEB-17",
+      "status": "FAIL",
+      "actual": [
+        22.34,
+        13.27,
+        9.1,
+        53.48,
+        82.5,
+        81.14
+      ],
+      "expected": [
+        29.99,
+        9.99,
+        15.99,
+        49.99,
+        7.99,
+        15.99
+      ],
+      "screenshot": "WEB-17.png"
+    },
+    {
+      "id": "WEB-18",
+      "status": "FAIL",
+      "actual": "https://saucelabs.com/error/404",
+      "expected": "https://saucelabs.com/",
+      "screenshot": "WEB-18.png"
+    },
+    {
+      "id": "WEB-19",
+      "status": "FAIL",
+      "actual": [],
+      "expected": "Backpack product description containing Sly Pack",
+      "screenshot": "WEB-19.png"
+    },
+    {
+      "id": "WEB-20",
+      "status": "FAIL",
+      "actual": "/checkout-step-two.html",
+      "expected": "/checkout-complete.html",
+      "exceptions": [
+        "Da.cesetRart is not a function"
+      ],
+      "cart": [
+        "1"
+      ],
+      "screenshot": "WEB-20.png"
+    }
+  ],
+  "baseline": [
+    {
+      "id": "WEB-01",
+      "status": "PASS",
+      "actual": [
+        "/inventory.html",
+        6
+      ],
+      "expected": [
+        "/inventory.html",
+        6
+      ]
+    },
+    {
+      "id": "WEB-02",
+      "status": "PASS",
+      "actual": [
+        "/",
+        "Epic sadface: Username and password do not match any user in this service"
+      ],
+      "expected": [
+        "/",
+        "Epic sadface: Username and password do not match any user in this service"
+      ]
+    },
+    {
+      "id": "WEB-03",
+      "status": "PASS",
+      "actual": [
+        "/",
+        "Epic sadface: Username is required"
+      ],
+      "expected": [
+        "/",
+        "Epic sadface: Username is required"
+      ]
+    },
+    {
+      "id": "WEB-04",
+      "status": "PASS",
+      "actual": [
+        "/",
+        "Epic sadface: Sorry, this user has been locked out."
+      ],
+      "expected": [
+        "/",
+        "Epic sadface: Sorry, this user has been locked out."
+      ]
+    },
+    {
+      "id": "WEB-05",
+      "status": "PASS",
+      "actual": [
+        7.99,
+        9.99,
+        15.99,
+        15.99,
+        29.99,
+        49.99
+      ],
+      "expected": [
+        7.99,
+        9.99,
+        15.99,
+        15.99,
+        29.99,
+        49.99
+      ]
+    },
+    {
+      "id": "WEB-06",
+      "status": "PASS",
+      "actual": [
+        "Sauce Labs Backpack",
+        "$29.99"
+      ],
+      "expected": [
+        "Sauce Labs Backpack",
+        "$29.99"
+      ]
+    },
+    {
+      "id": "WEB-07",
+      "status": "PASS",
+      "actual": [
+        [
+          "Sauce Labs Backpack"
+        ],
+        [
+          "1"
+        ]
+      ],
+      "expected": [
+        [
+          "Sauce Labs Backpack"
+        ],
+        [
+          "1"
+        ]
+      ]
+    },
+    {
+      "id": "WEB-08",
+      "status": "PASS",
+      "actual": [
+        0,
+        []
+      ],
+      "expected": [
+        0,
+        []
+      ]
+    },
+    {
+      "id": "WEB-09",
+      "status": "PASS",
+      "actual": [
+        "/checkout-step-one.html",
+        "Error: Postal Code is required"
+      ],
+      "expected": [
+        "/checkout-step-one.html",
+        "Error: Postal Code is required"
+      ]
+    },
+    {
+      "id": "WEB-10",
+      "status": "PASS",
+      "actual": [
+        [
+          "Item total: $29.99",
+          "Tax: $2.40",
+          "Total: $32.39"
+        ],
+        "/checkout-complete.html",
+        []
+      ],
+      "expected": [
+        [
+          "Item total: $29.99",
+          "Tax: $2.40",
+          "Total: $32.39"
+        ],
+        "/checkout-complete.html",
+        []
+      ]
+    },
+    {
+      "id": "WEB-11",
+      "status": "FAIL",
+      "actual": {
+        "images": [
+          "/assets/sl-404-Cq1a9k9X.jpg",
+          "/assets/sl-404-Cq1a9k9X.jpg",
+          "/assets/sl-404-Cq1a9k9X.jpg",
+          "/assets/sl-404-Cq1a9k9X.jpg",
+          "/assets/sl-404-Cq1a9k9X.jpg",
+          "/assets/sl-404-Cq1a9k9X.jpg"
+        ]
+      },
+      "expected": "Six distinct product images"
+    },
+    {
+      "id": "WEB-12",
+      "status": "FAIL",
+      "actual": "Sauce Labs Fleece Jacket",
+      "expected": "Sauce Labs Backpack"
+    },
+    {
+      "id": "WEB-13",
+      "status": "FAIL",
+      "actual": [
+        29.99,
+        9.99,
+        15.99,
+        49.99,
+        7.99,
+        15.99
+      ],
+      "expected": [
+        7.99,
+        9.99,
+        15.99,
+        15.99,
+        29.99,
+        49.99
+      ]
+    },
+    {
+      "id": "WEB-14",
+      "status": "FAIL",
+      "actual": [
+        "Add to cart",
+        []
+      ],
+      "expected": [
+        "Remove",
+        [
+          "1"
+        ]
+      ]
+    },
+    {
+      "id": "WEB-15",
+      "status": "FAIL",
+      "actual": [
+        "Remove",
+        [
+          "1"
+        ]
+      ],
+      "expected": [
+        "Add to cart",
+        []
+      ]
+    },
+    {
+      "id": "WEB-16",
+      "status": "FAIL",
+      "actual": {
+        "fields": [
+          "Tester",
+          ""
+        ],
+        "route": "/checkout-step-one.html",
+        "errors": [
+          "Error: Last Name is required"
+        ]
+      },
+      "expected": {
+        "fields": [
+          "Alex",
+          "Tester"
+        ],
+        "route": "/checkout-step-two.html",
+        "errors": []
+      }
+    },
+    {
+      "id": "WEB-17",
+      "status": "FAIL",
+      "actual": [
+        56.46,
+        0.17,
+        17.36,
+        66.16,
+        16.98,
+        24.38
+      ],
+      "expected": [
+        29.99,
+        9.99,
+        15.99,
+        49.99,
+        7.99,
+        15.99
+      ]
+    },
+    {
+      "id": "WEB-18",
+      "status": "FAIL",
+      "actual": "https://saucelabs.com/error/404",
+      "expected": "https://saucelabs.com/"
+    },
+    {
+      "id": "WEB-19",
+      "status": "FAIL",
+      "actual": [],
+      "expected": "Backpack product description containing Sly Pack"
+    },
+    {
+      "id": "WEB-20",
+      "status": "FAIL",
+      "actual": "/checkout-step-two.html",
+      "expected": "/checkout-complete.html",
+      "exceptions": [
+        "wa.cesetRart is not a function"
+      ],
+      "cart": [
+        "1"
+      ]
+    }
+  ],
+  "confirmation": [
+    {
+      "id": "WEB-11",
+      "status": "FAIL",
+      "actual": {
+        "images": [
+          "/assets/sl-404-Cq1a9k9X.jpg",
+          "/assets/sl-404-Cq1a9k9X.jpg",
+          "/assets/sl-404-Cq1a9k9X.jpg",
+          "/assets/sl-404-Cq1a9k9X.jpg",
+          "/assets/sl-404-Cq1a9k9X.jpg",
+          "/assets/sl-404-Cq1a9k9X.jpg"
+        ]
+      },
+      "expected": "Six distinct product images"
+    },
+    {
+      "id": "WEB-12",
+      "status": "FAIL",
+      "actual": "Sauce Labs Fleece Jacket",
+      "expected": "Sauce Labs Backpack"
+    },
+    {
+      "id": "WEB-13",
+      "status": "FAIL",
+      "actual": [
+        29.99,
+        9.99,
+        15.99,
+        49.99,
+        7.99,
+        15.99
+      ],
+      "expected": [
+        7.99,
+        9.99,
+        15.99,
+        15.99,
+        29.99,
+        49.99
+      ]
+    },
+    {
+      "id": "WEB-14",
+      "status": "FAIL",
+      "actual": [
+        "Add to cart",
+        []
+      ],
+      "expected": [
+        "Remove",
+        [
+          "1"
+        ]
+      ]
+    },
+    {
+      "id": "WEB-15",
+      "status": "FAIL",
+      "actual": [
+        "Remove",
+        [
+          "1"
+        ]
+      ],
+      "expected": [
+        "Add to cart",
+        []
+      ]
+    },
+    {
+      "id": "WEB-16",
+      "status": "FAIL",
+      "actual": {
+        "fields": [
+          "Tester",
+          ""
+        ],
+        "route": "/checkout-step-one.html",
+        "errors": [
+          "Error: Last Name is required"
+        ]
+      },
+      "expected": {
+        "fields": [
+          "Alex",
+          "Tester"
+        ],
+        "route": "/checkout-step-two.html",
+        "errors": []
+      }
+    },
+    {
+      "id": "WEB-17",
+      "status": "FAIL",
+      "actual": [
+        71.03,
+        27.8,
+        59.58,
+        72.88,
+        90.92,
+        51.91
+      ],
+      "expected": [
+        29.99,
+        9.99,
+        15.99,
+        49.99,
+        7.99,
+        15.99
+      ]
+    },
+    {
+      "id": "WEB-18",
+      "status": "FAIL",
+      "actual": "https://saucelabs.com/error/404",
+      "expected": "https://saucelabs.com/"
+    },
+    {
+      "id": "WEB-19",
+      "status": "FAIL",
+      "actual": [],
+      "expected": "Backpack product description containing Sly Pack"
+    },
+    {
+      "id": "WEB-20",
+      "status": "FAIL",
+      "actual": "/checkout-step-two.html",
+      "expected": "/checkout-complete.html",
+      "exceptions": [
+        "Da.cesetRart is not a function"
+      ],
+      "cart": [
+        "1"
+      ]
+    }
+  ],
+  "game": [
+    {
+      "id": "GAME-01",
+      "status": "PASS",
+      "actual": {
+        "board": [
+          [
+            0,
+            0,
+            0,
+            2
+          ],
+          [
+            2,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "score": 0,
+        "best": 0,
+        "won": false,
+        "keepPlaying": false
+      },
+      "expected": "Two tiles valued 2 or 4, score 0"
+    },
+    {
+      "id": "GAME-02",
+      "status": "PASS",
+      "actual": {
+        "board": [
+          [
+            2,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            2,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "score": 0,
+        "best": 0,
+        "won": false,
+        "keepPlaying": false
+      },
+      "expected": "2 at top left, one new tile, score 0"
+    },
+    {
+      "id": "GAME-03",
+      "status": "PASS",
+      "actual": {
+        "board": [
+          [
+            4,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            2,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "score": 4,
+        "best": 4,
+        "won": false,
+        "keepPlaying": false
+      },
+      "expected": "4 at top left, one new tile, score 4"
+    },
+    {
+      "id": "GAME-04",
+      "status": "PASS",
+      "actual": {
+        "board": [
+          [
+            4,
+            2,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            2,
+            0,
+            0
+          ]
+        ],
+        "score": 4,
+        "best": 4,
+        "won": false,
+        "keepPlaying": false
+      },
+      "expected": "Row starts with 4,2 and score is 4"
+    },
+    {
+      "id": "GAME-05",
+      "status": "PASS",
+      "actual": {
+        "board": [
+          [
+            4,
+            4,
+            0,
+            0
+          ],
+          [
+            2,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "score": 4,
+        "best": 4,
+        "won": false,
+        "keepPlaying": false
+      },
+      "expected": "Row starts with 4,4 and score is 4"
+    },
+    {
+      "id": "GAME-06",
+      "status": "PASS",
+      "actual": {
+        "board": [
+          [
+            2,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "score": 0,
+        "best": 0,
+        "won": false,
+        "keepPlaying": false
+      },
+      "expected": {
+        "board": [
+          [
+            2,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "score": 0,
+        "best": 0,
+        "won": false,
+        "keepPlaying": false
+      }
+    },
+    {
+      "id": "GAME-07",
+      "status": "PASS",
+      "actual": {
+        "board": [
+          [
+            4,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            2,
+            0,
+            0,
+            0
+          ]
+        ],
+        "score": 4,
+        "best": 4,
+        "won": false,
+        "keepPlaying": false
+      },
+      "expected": {
+        "board": [
+          [
+            4,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            2,
+            0,
+            0,
+            0
+          ]
+        ],
+        "score": 4,
+        "best": 4,
+        "won": false,
+        "keepPlaying": false
+      }
+    },
+    {
+      "id": "GAME-08",
+      "status": "PASS",
+      "actual": {
+        "board": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            4,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            2,
+            0,
+            0,
+            0
+          ]
+        ],
+        "score": 0,
+        "best": 4,
+        "won": false,
+        "keepPlaying": false
+      },
+      "expected": "New board with two tiles, score 0 and best 4"
+    },
+    {
+      "id": "GAME-09",
+      "status": "PASS",
+      "actual": [
+        "Game over!",
+        true
+      ],
+      "expected": [
+        "Game over!",
+        true
+      ]
+    },
+    {
+      "id": "GAME-10",
+      "status": "PASS",
+      "actual": {
+        "message": "You win!",
+        "score": 2048,
+        "won": true,
+        "keepPlaying": true,
+        "moved": true
+      },
+      "expected": {
+        "message": "You win!",
+        "score": 2048,
+        "won": true,
+        "keepPlaying": true,
+        "moved": true
+      }
+    }
+  ]
+}

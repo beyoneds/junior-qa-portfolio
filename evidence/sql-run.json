@@ -1,0 +1,184 @@
+{
+  "sqlite": "3.54.1",
+  "results": [
+    {
+      "id": "SQL-01",
+      "status": "PASS",
+      "rows": [
+        {
+          "id": 103,
+          "total_cents": 4597
+        },
+        {
+          "id": 104,
+          "total_cents": 1099
+        }
+      ]
+    },
+    {
+      "id": "SQL-02",
+      "status": "PASS",
+      "rows": [
+        {
+          "sku": "BACKPACK",
+          "quantity": 1,
+          "line_cents": 2999
+        },
+        {
+          "sku": "BIKE-LIGHT",
+          "quantity": 1,
+          "line_cents": 999
+        }
+      ]
+    },
+    {
+      "id": "SQL-03",
+      "status": "PASS",
+      "rows": [
+        {
+          "id": 4,
+          "name": "Lee"
+        }
+      ]
+    },
+    {
+      "id": "SQL-04",
+      "status": "PASS",
+      "rows": [
+        {
+          "status": "cancelled",
+          "orders_count": 1
+        },
+        {
+          "status": "completed",
+          "orders_count": 4
+        },
+        {
+          "status": "pending",
+          "orders_count": 1
+        }
+      ]
+    },
+    {
+      "id": "SQL-05",
+      "status": "PASS",
+      "rows": [
+        {
+          "name": "Alex",
+          "completed_count": 2
+        },
+        {
+          "name": "Maya",
+          "completed_count": 2
+        }
+      ]
+    },
+    {
+      "id": "SQL-06",
+      "status": "PASS",
+      "rows": [
+        {
+          "order_date": "2026-11-01",
+          "booked_cents": 3998
+        },
+        {
+          "order_date": "2026-11-02",
+          "booked_cents": 5696
+        },
+        {
+          "order_date": "2026-11-03",
+          "booked_cents": 4999
+        }
+      ]
+    },
+    {
+      "id": "SQL-07",
+      "status": "PASS",
+      "rows": [
+        {
+          "id": 104,
+          "total_cents": 1099,
+          "line_cents": 999,
+          "delta_cents": 100
+        }
+      ]
+    },
+    {
+      "id": "SQL-08",
+      "status": "PASS",
+      "rows": [
+        {
+          "id": 105,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "SQL-09",
+      "status": "PASS",
+      "rows": [
+        {
+          "sku": "BACKPACK",
+          "units_sold": 2,
+          "sales_rank": 1
+        },
+        {
+          "sku": "BIKE-LIGHT",
+          "units_sold": 2,
+          "sales_rank": 1
+        },
+        {
+          "sku": "ONESIE",
+          "units_sold": 2,
+          "sales_rank": 1
+        },
+        {
+          "sku": "JACKET",
+          "units_sold": 1,
+          "sales_rank": 2
+        }
+      ]
+    },
+    {
+      "id": "SQL-10",
+      "status": "PASS",
+      "rows": [
+        {
+          "customer_id": 1,
+          "id": 106,
+          "status": "completed"
+        },
+        {
+          "customer_id": 2,
+          "id": 104,
+          "status": "completed"
+        },
+        {
+          "customer_id": 3,
+          "id": 105,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "SQL-11",
+      "status": "PASS",
+      "rows": [
+        {
+          "id": 3,
+          "name": "Sam"
+        }
+      ]
+    },
+    {
+      "id": "SQL-12",
+      "status": "PASS",
+      "rows": [
+        {
+          "booked_cents": 14693,
+          "line_cents": 14593
+        }
+      ]
+    }
+  ]
+}
